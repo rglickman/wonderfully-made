@@ -404,6 +404,7 @@ window.WONDERFULLY_MADE_DATA = {
       role: "Owner • Certified Reflexologist",
       credentials: "ARCB Nationally Certified • RAA & NCRA Member • Certified in Aromatherapy",
       bio: "I am a nationally certified reflexologist through ARCB (American Reflexology Certification Board), a member of RAA (Reflexology Association of America), and a member of NCRA (North Carolina Reflexology Association). I was on the board of GRO (Georgia Reflexology Organization) until my move to Charlotte, NC. I was trained under Roz Zollinger in Atlanta and received both my foot reflexology and my advanced foot reflexology at her Heal Center, and have also gone on to learn Thai Reflexology. It is a privilege to practice this amazing modality, and to be a part of health journeys.",
+      image: "assets/images/cropped-Jean-0028-1.jpg",
       initials: "JG"
     },
     {
@@ -411,15 +412,16 @@ window.WONDERFULLY_MADE_DATA = {
       role: "Technology",
       credentials: "Digital Operations & Systems",
       bio: "Keeping Wonderfully Made Reflexology connected, streamlined, and accessible so Jean can focus entirely on caring for her clients.",
+      image: "assets/images/cropped-Club-201-32-of-39-2.jpg",
       initials: "RG"
     },
     {
       name: "Rascal",
       role: "The Real Boss",
       credentials: "Chief Morale & Relaxation Officer",
-      bio: "Setting the gold standard for afternoon relaxation, warm welcomes, and stress-free living in our Charlotte home.",
-      image: "assets/images/rascal-boss.jpg",
-      initials: "🐾"
+      bio: "Reminding everyone daily of the importance of joyful curiosity, warm hospitality, and taking time to unwind in our new Charlotte, NC home.",
+      image: "assets/images/Rascal-small.jpg",
+      initials: "🐦"
     }
   ],
 
@@ -434,6 +436,7 @@ window.WONDERFULLY_MADE_DATA = {
       title: "Practicing in Our New Home in Charlotte, NC!",
       date: "Recent Update",
       category: "Practice News",
+      image: "assets/images/cropped-trees.jpg",
       excerpt:
         "Just moved to Charlotte, NC and looking forward to practicing in my new home! Now welcoming new and returning clients across the Greater Charlotte area.",
       content: [
@@ -447,6 +450,7 @@ window.WONDERFULLY_MADE_DATA = {
       title: "More to come!",
       date: "March 6, 2018",
       category: "Announcements",
+      image: "assets/images/foot3.jpg",
       excerpt: "Stay tuned for upcoming news regarding Wonderfully Made LLC.",
       content: [
         "Stay tuned for upcoming news regarding Wonderfully Made LLC.",

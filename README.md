@@ -13,20 +13,21 @@ wonderfully-made/
 ├── package.json                  # Helpful local server & Firebase scripts
 ├── scripts/
 │   └── sync-wordpress-assets.sh  # Optional script to archive legacy WP media uploads
+├── reference/
+│   └── wordpress-snapshot/       # Non-public archived snapshot of the original WordPress site
 └── public/                       # Deployed static site root
     ├── index.html                # Front Page (Hero, What is Reflexology, Zone Map, History, 20 Studies, Testimonials, Team)
     ├── pricing.html              # Redesigned Pricing & Services page + Interactive Session Estimator
     ├── blog.html                 # Blog & Charlotte, NC Practice Updates
     ├── privacy-statement.html    # Privacy Statement
     ├── 404.html                  # Custom 404 page
-    ├── favicon.svg               # Botanical emblem SVG favicon
     ├── css/
     │   └── styles.css            # Art-directed Vanilla CSS design system
     ├── js/
     │   ├── site-data.js          # ⭐ SINGLE-FILE EASY CONFIG (edit prices, phone, email, articles here!)
     │   └── main.js               # Interactive Zone Explorer, Research Filter & Session Estimator
     └── assets/
-        └── images/               # High-res photography & vector emblems
+        └── images/               # Authentic photography, business card & footprint logo/favicon
 ```
 
 ---
